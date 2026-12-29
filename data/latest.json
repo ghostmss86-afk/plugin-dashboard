@@ -1,6 +1,6 @@
 {
   "snapshot": {
-    "at": "2026-12-28T08:14:12.250Z",
+    "at": "2026-12-29T08:22:59.021Z",
     "x": {
       "handle": "mixinhub",
       "followers": null,
@@ -73,8 +73,8 @@
           "url": "https://awesome-dsh-plugin.com/p/ghostmss86-afk/dsh-skin-studio/"
         },
         "delta": {
-          "week": 12,
-          "month": -3,
+          "week": 0,
+          "month": 0,
           "stars": 0,
           "releaseDownloads": 0
         }
@@ -107,8 +107,8 @@
         },
         "market": null,
         "delta": {
-          "week": 52,
-          "month": 21,
+          "week": 0,
+          "month": 0,
           "stars": 0,
           "releaseDownloads": 0
         }
@@ -125,7 +125,7 @@
       "action": "可以按自己的节奏做功能，不必赶修",
       "samples": [],
       "status": "pending",
-      "at": "2026-12-28T08:14:12.251Z"
+      "at": "2026-12-29T08:22:59.023Z"
     },
     {
       "id": "sig-dsh-featured-market-quiet",
@@ -135,7 +135,7 @@
       "action": "可以按自己的节奏做功能，不必赶修",
       "samples": [],
       "status": "pending",
-      "at": "2026-12-28T08:14:12.251Z"
+      "at": "2026-12-29T08:22:59.023Z"
     }
   ]
 }
